@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>Welcome My Profile</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            text-align: center;
+        }
+
+        /* ===== Banner ===== */
+        .banner {
+            position: relative;
+            height: 280px;
+            background-image: url("abstract-background-wallpaper-zoom.jpg"); /* ใส่รูปหนังหรือรูปพื้นหลัง */
+            background-size: cover;
+            background-position: center;
+        }
+
+        .banner h1 {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+            font-size: 46px;
+            font-weight: bold;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+        }
+
+        /* ===== Profile Section ===== */
+        .profiles {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin: 40px 0;
+            flex-wrap: wrap;
+        }
+
+        .profile-card {
+            background: white;
+            width: 260px;
+            padding: 16px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+        }
+
+        .profile-card img {
+            width: 100%;
+            border-radius: 8px;
+        }
+
+        .edit-text {
+            margin-top: 12px;
+            font-size: 14px;
+            color: #666;
+        }
+
+        .sub-text {
+            font-size: 12px;
+            color: #999;
+        }
+
+        /* ===== Welcome Text ===== */
+        .welcome {
+            margin: 30px 0 50px;
+            font-size: 26px;
+            color: #b08b57;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Banner -->
+    <div class="banner">
+        <h1>welcome my profile</h1>
+    </div>
+
+    <!-- Profiles -->
+    <div class="profiles">
+        <div class="profile-card">
+            <img src="11062577-63d3-44ae-a5e2-37b4c4587743.jpg" alt="profiles1">
+            <div class="edit-text">คลิกเพื่อแก้ไขข้อความ</div>
+            <div class="sub-text">คลิกเพื่อเพิ่มคำอธิบาย</div>
+        </div>
+
+        <div class="profile-card">
+            <img src="image.png" alt="profile 2">
+            <div class="edit-text">คลิกเพื่อแก้ไขข้อความ</div>
+            <div class="sub-text">คลิกเพื่อเพิ่มคำอธิบาย</div>
+        </div>
+    </div>
+
+    <!-- Welcome -->
+    <div class="welcome">
+        <a href="index2.html" target="_blank"> ยินดีต้อนรับเข้าสู่การเรียนการสอน</a>
+    </div>
+
+</body>
+</html>
+
